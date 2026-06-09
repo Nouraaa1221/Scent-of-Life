@@ -1,0 +1,731 @@
+[
+  {
+    "id": 1,
+    "nom": "Santal 33",
+    "marque": "Le Labo",
+    "prix": 280,
+    "image": "https://www.24s.com/static/images/2ZUrMxhwz76uKukFzpa6VLcsTYM=/400x400/85a4442df71f41d2940fcd306c21479d",
+    "genre": "mixte",
+    "age_cible": "25-45",
+    "saison": ["automne", "hiver"],
+    "famille": "boisée",
+    "notes": { "tete": ["Cardamome", "Iris"], "coeur": ["Santal", "Cèdre"], "fond": ["Musc", "Cuir"] },
+    "region": "Amérique du Nord",
+    "rarete": "niche",
+    "description": "Parfum boisé cuiré iconique et moderne.",
+    "note_moyenne": 4.8,
+    "nb_avis": 2340,
+    "similaires": [2, 7, 12],
+    "acheter": [
+      { "site": "Sephora", "url": "https://www.sephora.fr/p/santal-33---eau-de-parfum-P10028005.html", "prix": 280 },
+      { "site": "Le Labo", "url": "https://www.lelabofragrances.com/classic-collection/santal-33/perfuming-body-lotion", "prix": 280 }
+    ],
+    "commentaires": [
+      { "auteur": "Mathilde", "note": 5, "texte": "Une odeur boisée unique qui tient toute la journée sur la peau. Un chef-d'œuvre de la parfumerie." },
+      { "auteur": "Thomas", "note": 4, "texte": "Très singulier, on me demande souvent ce que je porte. Attention à ne pas en mettre trop." },
+      { "auteur": "Sophie", "note": 5, "texte": "Le mariage du santal et du cuir est d'une élégance rare. Il vaut totalement son prix de niche." }
+    ]
+  },
+  {
+    "id": 2,
+    "nom": "Black Opium",
+    "marque": "Yves Saint Laurent",
+    "prix": 105,
+    "image": "https://www.yslbeauty.fr/dw/image/v2/AAQP_PRD/on/demandware.static/-/Sites-ysl-master-catalog/default/dw262cf7f6/square/Fragrance/For-Her/Black-Opium/3365440787919_black-opium-eau-de-parfum_50ml_Alt1.jpg?sw=698&sh=698&sm=cut&sfrm=png&q=85",
+    "genre": "femme",
+    "age_cible": "18-35",
+    "saison": ["automne", "hiver"],
+    "famille": "orientale",
+    "notes": { "tete": ["Poire", "Poivre Rose"], "coeur": ["Café", "Jasmin"], "fond": ["Vanille", "Patchouli"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Gourmand café-vanille très addictif.",
+    "note_moyenne": 4.6,
+    "nb_avis": 8920,
+    "similaires": [5, 9, 14],
+    "acheter": [
+      { "site": "Sephora", "url": "https://www.sephora.fr/p/black-opium-le-parfum---eau-de-parfum-vaporisateur-P10047227.html", "prix": 105 }
+    ],
+    "commentaires": [
+      { "auteur": "Chloé", "note": 5, "texte": "L'accord café et vanille est ultra gourmand et sensuel. Mon parfum fétiche pour sortir !" },
+      { "auteur": "Emma", "note": 4, "texte": "Très addictif et chaud pour l'hiver, même si beaucoup de femmes le portent déjà." },
+      { "auteur": "Julie", "note": 5, "texte": "Une excellente tenue, il laisse un sillage incroyable derrière soi." }
+    ]
+  },
+  {
+    "id": 3,
+    "nom": "Sauvage",
+    "marque": "Dior",
+    "prix": 120,
+    "image": "https://images.unsplash.com/photo-1698877577733-65ae7dee328c?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8c2F1dmFnZSUyMGRpb3J8ZW58MHx8MHx8fDA%3D",
+    "genre": "homme",
+    "age_cible": "20-50",
+    "saison": ["printemps", "été", "automne"],
+    "famille": "fraîche",
+    "notes": { "tete": ["Bergamote", "Poivre"], "coeur": ["Lavande"], "fond": ["Ambroxan", "Cèdre"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Best-seller masculin mondial frais et puissant.",
+    "note_moyenne": 4.7,
+    "nb_avis": 15600,
+    "similaires": [6, 11, 15],
+    "acheter": [
+      { "site": "Dior", "url": "https://www.dior.com/fr_fr/beauty/products/sauvage-elixir-Y0996460.html", "prix": 120 }
+    ],
+    "commentaires": [
+      { "auteur": "Lucas", "note": 5, "texte": "Une fraîcheur brute incroyable au début, qui laisse place à un fond boisé hyper masculin." },
+      { "auteur": "Antoine", "note": 4, "texte": "Très puissant et frais, la tenue est excellente. Un classique efficace." },
+      { "auteur": "Guillaume", "note": 5, "texte": "Ma femme adore quand je le porte. La bergamote apporte un vrai coup de fouet." }
+    ]
+  },
+  {
+    "id": 4,
+    "nom": "Chance Eau Tendre",
+    "marque": "Chanel",
+    "prix": 135,
+    "image": "https://images.unsplash.com/photo-1588177925144-2fd3e4e7ce57?q=80&w=411&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "genre": "femme",
+    "age_cible": "18-40",
+    "saison": ["printemps", "été"],
+    "famille": "florale",
+    "notes": { "tete": ["Pamplemousse"], "coeur": ["Jasmin"], "fond": ["Musc blanc"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Fraîcheur florale douce et lumineuse.",
+    "note_moyenne": 4.5,
+    "nb_avis": 6700,
+    "similaires": [8, 10, 16],
+    "acheter": [
+      { "site": "Chanel", "url": "https://www.chanel.com/fr/parfums/p/126250/chance-eau-tendre-eau-de-parfum-vaporisateur/", "prix": 125 }
+    ],
+    "commentaires": [
+      { "auteur": "Clara", "note": 4, "texte": "Doux, fleuri et fruité à la fois. Parfait pour les journées ensoleillées de printemps." },
+      { "auteur": "Léa", "note": 5, "texte": "Un parfum tellement propre et frais, le musc blanc apporte une douceur unique." }
+    ]
+  },
+  {
+    "id": 5,
+    "nom": "La Vie Est Belle",
+    "marque": "Lancôme",
+    "prix": 95,
+    "image": "https://images.unsplash.com/photo-1613521140785-e85e427f8002?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8bGElMjB2aWUlMjBlc3QlMjBiZWxsZSUyMHBhcmZ1bSUyMGxhbmNvbWV8ZW58MHx8MHx8fDA%3D",
+    "genre": "femme",
+    "age_cible": "25-55",
+    "saison": ["automne", "hiver"],
+    "famille": "gourmande",
+    "notes": { "tete": ["Poire"], "coeur": ["Iris"], "fond": ["Vanille", "Praline"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Parfum sucré optimiste et chaleureux.",
+    "note_moyenne": 4.4,
+    "nb_avis": 12300,
+    "similaires": [2, 9, 13],
+    "acheter": [
+      { "site": "Sephora", "url": "https://www.sephora.fr/p/la-vie-est-belle---eau-de-parfum-P1067011.html", "prix": 149 }
+    ],
+    "commentaires": [
+      { "auteur": "Sarah", "note": 5, "texte": "Le parfum le plus réconfortant du monde. Très sucré grâce à la praline, j'adore !" },
+      { "auteur": "Manon", "note": 4, "texte": "L'iris apporte une touche élégante qui équilibre bien le côté très gourmand." }
+    ]
+  },
+  {
+    "id": 6,
+    "nom": "Bleu de Chanel",
+    "marque": "Chanel",
+    "prix": 130,
+    "image": "https://images.unsplash.com/photo-1523293182086-7651a899d37f?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "genre": "homme",
+    "age_cible": "25-50",
+    "saison": ["toutes"],
+    "famille": "boisée",
+    "notes": { "tete": ["Citron", "Menthe"], "coeur": ["Gingembre"], "fond": ["Cèdre", "Encens"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Élégance boisée intemporelle.",
+    "note_moyenne": 4.6,
+    "nb_avis": 9800,
+    "similaires": [3, 11, 15],
+    "acheter": [
+      { "site": "Chanel", "url": "https://www.chanel.com/fr/parfums/p/107230/bleu-de-chanel-lexclusif/", "prix": 325 }
+    ],
+    "commentaires": [
+      { "auteur": "Nicolas", "note": 5, "texte": "Le parfum polyvalent par excellence. Frais au départ puis très boisé et mystérieux." }
+    ]
+  },
+  {
+    "id": 7,
+    "nom": "Oud Wood",
+    "marque": "Tom Ford",
+    "prix": 320,
+    "image": "https://images.unsplash.com/photo-1642698215110-87817f1fbe0e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8b3VkJTIwd29vZCUyMHBhcmZ1bXxlbnwwfHwwfHx8MA%3D%3D",
+    "genre": "mixte",
+    "age_cible": "30-60",
+    "saison": ["automne", "hiver"],
+    "famille": "orientale",
+    "notes": { "tete": ["Oud"], "coeur": ["Santal"], "fond": ["Ambre", "Musc"] },
+    "region": "USA",
+    "rarete": "niche",
+    "description": "Oud luxueux chaud et mystérieux.",
+    "note_moyenne": 4.9,
+    "nb_avis": 3200,
+    "similaires": [1, 12, 17],
+    "acheter": [
+      { "site": "Tom Ford", "url": "https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum", "prix": 320 }
+    ],
+    "commentaires": [
+      { "auteur": "Arthur", "note": 5, "texte": "Un parfum d'une noblesse incroyable. Le bois de oud est fumé et très distingué." }
+    ]
+  },
+  {
+    "id": 8,
+    "nom": "Mon Paris",
+    "marque": "YSL",
+    "prix": 98,
+    "image": "https://www.yslbeauty.fr/dw/image/v2/AAQP_PRD/on/demandware.static/-/Sites-ysl-master-catalog/default/dwb7ee5c43/square/Packshots/Fragrance/For-her/WW-41800YSL/3614270561634_90_mon-paris-eau-de-parfum_Alt1-v2.png",
+    "genre": "femme",
+    "age_cible": "18-35",
+    "saison": ["printemps", "été"],
+    "famille": "florale",
+    "notes": { "tete": ["Fraise"], "coeur": ["Pivoine"], "fond": ["Patchouli"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Romantique et moderne parisien.",
+    "note_moyenne": 4.3,
+    "nb_avis": 5400,
+    "similaires": [4, 10, 16],
+    "acheter": [
+      { "site": "Sephora", "url": "https://www.sephora.fr/p/mon-paris---eau-de-parfum-originale-P2585007.html", "prix": 175 }
+    ],
+    "commentaires": [
+      { "auteur": "Inès", "note": 4, "texte": "Très fruité avec sa note de fraise, c'est un parfum jeune, pétillant et romantique." }
+    ]
+  },
+  {
+    "id": 9,
+    "nom": "Si",
+    "marque": "Armani",
+    "prix": 110,
+    "image": "https://images.unsplash.com/photo-1611242956059-53e4c29e6b22?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "genre": "femme",
+    "age_cible": "25-55",
+    "saison": ["printemps", "automne"],
+    "famille": "chyprée",
+    "notes": { "tete": ["Cassis"], "coeur": ["Rose"], "fond": ["Vanille"] },
+    "region": "Italie",
+    "rarete": "courant",
+    "description": "Féminin élégant et sensuel.",
+    "note_moyenne": 4.4,
+    "nb_avis": 7100,
+    "similaires": [5, 2, 13],
+    "acheter": [
+      { "site": "Armani", "url": "https://www.armanibeauty.fr/parfums/parfums-pour-femme/si/si-eau-de-parfum-intense-rechargeable/ww-00745-arm.html", "prix": 97 }
+    ],
+    "commentaires": [
+      { "auteur": "Camille", "note": 4, "texte": "Le cassis apporte une vraie signature au départ. Très chic pour le travail." }
+    ]
+  },
+  {
+    "id": 10,
+    "nom": "Flowerbomb",
+    "marque": "Viktor & Rolf",
+    "prix": 115,
+    "image": "https://images.unsplash.com/photo-1673443143036-ef6eec48c595?q=80&w=435&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "genre": "femme",
+    "age_cible": "20-45",
+    "saison": ["automne", "hiver"],
+    "famille": "florale",
+    "notes": { "tete": ["Bergamote"], "coeur": ["Rose"], "fond": ["Patchouli"] },
+    "region": "Pays-Bas",
+    "rarete": "courant",
+    "description": "Explosion florale intense.",
+    "note_moyenne": 4.5,
+    "nb_avis": 6200,
+    "similaires": [4, 8, 16],
+    "acheter": [
+      { "site": "Sephora", "url": "https://www.sephora.fr/p/flowerbomb---eau-de-parfum-P51204.html", "prix": 94 }
+    ],
+    "commentaires": [
+      { "auteur": "Alice", "note": 5, "texte": "Un bouquet de fleurs opulent avec une très bonne tenue d'automne." }
+    ]
+  },
+  {
+    "id": 11,
+    "nom": "Acqua di Giò",
+    "marque": "Armani",
+    "prix": 85,
+    "image": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.410.2x.avif",
+    "genre": "homme",
+    "age_cible": "18-40",
+    "saison": ["printemps", "été"],
+    "famille": "aquatique",
+    "notes": { "tete": ["Agrumes"], "coeur": ["Romarin"], "fond": ["Musc"] },
+    "region": "Italie",
+    "rarete": "courant",
+    "description": "Fraîcheur marine méditerranéenne.",
+    "note_moyenne": 4.5,
+    "nb_avis": 11200,
+    "similaires": [3, 6, 15],
+    "acheter": [
+      { "site": "Armani", "url": "https://www.armanibeauty.fr/parfums/fragrance-festival/acqua-di-gio-parfum/ww-00846-arm.html", "prix": 85 }
+    ],
+    "commentaires": [
+      { "auteur": "Hugo", "note": 5, "texte": "Parfait pour l'été. Il donne l'impression d'être en vacances au bord de la mer." }
+    ]
+  },
+  {
+    "id": 12,
+    "nom": "Baccarat Rouge 540",
+    "marque": "MFK",
+    "prix": 380,
+    "image": "https://fimgs.net/mdimg/perfume/o.46066.jpg",
+    "genre": "mixte",
+    "age_cible": "25-55",
+    "saison": ["toutes"],
+    "famille": "ambrée",
+    "notes": { "tete": ["Safran"], "coeur": ["Ambre gris"], "fond": ["Cèdre"] },
+    "region": "France",
+    "rarete": "collector",
+    "description": "Parfum culte luxueux et reconnaissable.",
+    "note_moyenne": 4.9,
+    "nb_avis": 4100,
+    "similaires": [1, 7, 17],
+    "acheter": [
+      { "site": "MFK", "url": "https://www.franciskurkdjian.com/eu-fr/p/baccarat-rouge-540-eau-de-parfum-RA12232.html", "prix": 265 }
+    ],
+    "commentaires": [
+      { "auteur": "Maxime", "note": 5, "texte": "Inimitable. Une odeur de sucre brûlé et d'ambre gris d'un luxe absolu." }
+    ]
+  },
+  {
+    "id": 13,
+    "nom": "Coco Mademoiselle",
+    "marque": "Chanel",
+    "prix": 140,
+    "image": "https://fimgs.net/mdimg/perfume-thumbs/375x500.48310.jpg",
+    "genre": "femme",
+    "age_cible": "20-50",
+    "saison": ["toutes"],
+    "famille": "orientale",
+    "notes": { "tete": ["Orange"], "coeur": ["Rose"], "fond": ["Patchouli"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Chic intemporel Chanel.",
+    "note_moyenne": 4.7,
+    "nb_avis": 14500,
+    "similaires": [4, 6, 9],
+    "acheter": [
+      { "site": "Chanel", "url": "https://www.chanel.com/fr/parfums/p/116660/coco-mademoiselle-eau-de-parfum-intense-vaporisateur/", "prix": 182 }
+    ],
+    "commentaires": [
+      { "auteur": "Léna", "note": 5, "texte": "Le parfum de la Parisienne par excellence. Frais, patchouli et classe." }
+    ]
+  },
+  {
+    "id": 14,
+    "nom": "Good Girl",
+    "marque": "Carolina Herrera",
+    "prix": 105,
+    "image": "https://fimgs.net/mdimg/perfume-thumbs/375x500.39681.jpg",
+    "genre": "femme",
+    "age_cible": "18-35",
+    "saison": ["automne", "hiver"],
+    "famille": "gourmande",
+    "notes": { "tete": ["Amande"], "coeur": ["Jasmin"], "fond": ["Cacao"] },
+    "region": "USA",
+    "rarete": "courant",
+    "description": "Féminité audacieuse et sucrée.",
+    "note_moyenne": 4.4,
+    "nb_avis": 7800,
+    "similaires": [2, 5, 10],
+    "acheter": [
+      { "site": "Sephora", "url": "https://www.sephora.fr/p/good-girl---eau-de-parfum-P2700015.html", "prix": 79 }
+    ],
+    "commentaires": [
+      { "auteur": "Eva", "note": 5, "texte": "Le flacon en forme de stiletto est sublime et le jus amande-cacao est hyper sensuel." }
+    ]
+  },
+  {
+    "id": 15,
+    "nom": "L'Homme YSL",
+    "marque": "YSL",
+    "prix": 92,
+    "image": "https://i1.perfumesclub.com/grande/17296.jpg",
+    "genre": "homme",
+    "age_cible": "20-45",
+    "saison": ["printemps", "automne"],
+    "famille": "boisée",
+    "notes": { "tete": ["Gingembre"], "coeur": ["Poivre blanc"], "fond": ["Cèdre"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Élégance masculine moderne.",
+    "note_moyenne": 4.4,
+    "nb_avis": 8900,
+    "similaires": [3, 6, 11],
+    "acheter": [
+      { "site": "Sephora", "url": "https://www.sephora.fr/p/la-nuit-de-l-homme---eau-de-toilette-originale-P80400.html", "prix": 92 }
+    ],
+    "commentaires": [
+      { "auteur": "Romain", "note": 4, "texte": "Un boisé discret et frais grâce au gingembre. Très agréable pour le quotidien." }
+    ]
+  },
+  {
+    "id": 16,
+    "nom": "Miss Dior",
+    "marque": "Dior",
+    "prix": 125,
+    "image": "https://www.dior.com/dw/image/v2/BGXS_PRD/on/demandware.static/-/Sites-master_dior/default/dwd4fe581f/Y0996347/Y0996347_C099600764_E01_ZHC.jpg?sw=1920",
+    "genre": "femme",
+    "age_cible": "18-40",
+    "saison": ["printemps", "été"],
+    "famille": "florale",
+    "notes": { "tete": ["Mandarine"], "coeur": ["Rose de Grasse"], "fond": ["Musc"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Rose moderne fraîche et élégante.",
+    "note_moyenne": 4.6,
+    "nb_avis": 9300,
+    "similaires": [4, 8, 13],
+    "acheter": [
+      { "site": "Dior", "url": "https://www.dior.com/fr_fr/beauty/products/miss-dior-eau-de-parfum-Y0996347.html", "prix": 172 }
+    ],
+    "commentaires": [
+      { "auteur": "Zoe", "note": 5, "texte": "Une rose de Grasse fraîche et moderne. Très romantique." }
+    ]
+  },
+  {
+    "id": 17,
+    "nom": "Portrait of a Lady",
+    "marque": "Frédéric Malle",
+    "prix": 350,
+    "image": "https://fimgs.net/mdimg/perfume-thumbs/dark-375x500.10464.2x.avif",
+    "genre": "femme",
+    "age_cible": "30-60",
+    "saison": ["automne", "hiver"],
+    "famille": "orientale",
+    "notes": { "tete": ["Rose"], "coeur": ["Patchouli"], "fond": ["Encens"] },
+    "region": "France",
+    "rarete": "niche",
+    "description": "Rose opulente et intense de niche.",
+    "note_moyenne": 4.8,
+    "nb_avis": 1800,
+    "similaires": [7, 12, 1],
+    "acheter": [
+      { "site": "Frédéric Malle", "url": "https://www.fredericmalle.eu/fr-e-uf/product/19566/50241/perfume/portrait-of-a-lady/par-dominique-ropion#/sku/86697", "prix": 350 }
+    ],
+    "commentaires": [
+      { "auteur": "Victoria", "note": 5, "texte": "Une rose sombre, gothique, sublimée par l'encens et le patchouli. Un chef-d'œuvre." }
+    ]
+  },
+  {
+    "id": 18,
+    "nom": "Libre",
+    "marque": "YSL",
+    "prix": 115,
+    "image": "https://fimgs.net/mdimg/perfume-thumbs/375x500.56077.jpg",
+    "genre": "femme",
+    "age_cible": "20-45",
+    "saison": ["automne", "hiver"],
+    "famille": "florale",
+    "notes": { "tete": ["Lavande"], "coeur": ["Jasmin"], "fond": ["Vanille"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Lavande feminine moderne et sensuelle.",
+    "note_moyenne": 4.5,
+    "nb_avis": 7600,
+    "similaires": [2, 9, 4],
+    "acheter": [
+      { "site": "Sephora", "url": "https://www.sephora.fr/p/libre---eau-de-parfum-P3800005.html", "prix": 85 }
+    ],
+    "commentaires": [
+      { "auteur": "Lola", "note": 5, "texte": "La lavande travaillée pour femme donne un côté androgyne et puissant très moderne." }
+    ]
+  },
+  {
+    "id": 19,
+    "nom": "J’adore",
+    "marque": "Dior",
+    "prix": 130,
+    "image": "https://www.dior.com/dw/image/v2/BGXS_PRD/on/demandware.static/-/Sites-master_dior/default/dwd4fe581f/Y0998031/Y0998031_C099600456_E01_ZHC.jpg?sw=1920",
+    "genre": "femme",
+    "age_cible": "25-55",
+    "saison": ["printemps", "été"],
+    "famille": "florale",
+    "notes": { "tete": ["Ylang-Ylang"], "coeur": ["Rose"], "fond": ["Musc"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Grande fleur dorée iconique Dior.",
+    "note_moyenne": 4.6,
+    "nb_avis": 9800,
+    "similaires": [16, 8, 4],
+    "acheter": [
+      { "site": "Dior", "url": "https://www.dior.com/fr_fr/beauty/products/jadore-eau-de-parfum-Y0998031.html", "prix": 170 }
+    ],
+    "commentaires": [
+      { "auteur": "Isabelle", "note": 4, "texte": "Lumineux, solaire et ultra féminin. Un grand classique indémodable." }
+    ]
+  },
+  {
+    "id": 20,
+    "nom": "Terre d’Hermès",
+    "marque": "Hermès",
+    "prix": 110,
+    "image": "https://i1.perfumesclub.com/grande/158805-2.jpg",
+    "genre": "homme",
+    "age_cible": "25-60",
+    "saison": ["automne", "printemps"],
+    "famille": "boisée",
+    "notes": { "tete": ["Orange"], "coeur": ["Poivre"], "fond": ["Vétiver"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Boisé minéral élégant et naturel.",
+    "note_moyenne": 4.7,
+    "nb_avis": 8700,
+    "similaires": [3, 6, 11],
+    "acheter": [
+      { "site": "Hermès", "url": "https://www.hermes.com/fr/fr/product/terre-d-hermes-parfum-V107758V0/", "prix": 240 }
+    ],
+    "commentaires": [
+      { "auteur": "Alex", "note": 5, "texte": "Une odeur de terre mouillée mixée avec de l'orange amère. Ultra élégant." }
+    ]
+  },
+  {
+    "id": 21,
+    "nom": "Aventus",
+    "marque": "Creed",
+    "prix": 395,
+    "image": "https://noseparis.com/media/catalog/product/cache/2a6b0744b87cbe1990f7a65c1fd3659e/a/v/aventus-.png",
+    "genre": "homme",
+    "age_cible": "25-60",
+    "saison": ["printemps", "été"],
+    "famille": "fruitée",
+    "notes": { "tete": ["Ananas"], "coeur": ["Bouleau"], "fond": ["Musc"] },
+    "region": "Angleterre",
+    "rarete": "niche",
+    "description": "Parfum de pouvoir fruité et fumé.",
+    "note_moyenne": 4.9,
+    "nb_avis": 5600,
+    "similaires": [3, 7, 12],
+    "acheter": [
+      { "site": "Creed", "url": "https://www.creedfragrance.fr/p/aventus/12870029/", "prix": 330 }
+    ],
+    "commentaires": [
+      { "auteur": "Marc", "note": 5, "texte": "L'ananas fumé donne une aura de confiance incroyable. Cher mais impérial." }
+    ]
+  },
+  {
+    "id": 22,
+    "nom": "Delina",
+    "marque": "Parfums de Marly",
+    "prix": 260,
+    "image": "https://cdn.flaconi.fr/media/catalog/product/p/a/parfums-de-marly-null-eau-de-parfum-30-ml-3700578502476.jpg?w=1200&q=80",
+    "genre": "femme",
+    "age_cible": "20-45",
+    "saison": ["printemps", "été"],
+    "famille": "florale",
+    "notes": { "tete": ["Litchi"], "coeur": ["Rose"], "fond": ["Vanille"] },
+    "region": "France",
+    "rarete": "niche",
+    "description": "Rose fruitée très moderne et luxueuse.",
+    "note_moyenne": 4.8,
+    "nb_avis": 3400,
+    "similaires": [8, 10, 16],
+    "acheter": [
+      { "site": "Parfums de Marly", "url": "https://parfums-de-marly.com/fr/products/delina-30ml?_pos=3&_sid=7895f4f1b&_ss=r", "prix": 180 }
+    ],
+    "commentaires": [
+      { "auteur": "Léna", "note": 5, "texte": "Une rose moderne acidulée par le litchi et adoucie par la vanille. Divin." }
+    ]
+  },
+  {
+    "id": 23,
+    "nom": "Layton",
+    "marque": "Parfums de Marly",
+    "prix": 250,
+    "image": "https://parfums-de-marly.com/cdn/shop/files/LAYTON-PERFUME-200-PACK1-1X1_CENTERED_b1c0caab-e449-4e3c-9780-195aad3a1ae5.png?v=1759501470&width=1445",
+    "genre": "homme",
+    "age_cible": "25-55",
+    "saison": ["automne", "hiver"],
+    "famille": "orientale",
+    "notes": { "tete": ["Pomme"], "coeur": ["Lavande"], "fond": ["Vanille"] },
+    "region": "France",
+    "rarete": "niche",
+    "description": "Vanille épicée élégante et masculine.",
+    "note_moyenne": 4.8,
+    "nb_avis": 2900,
+    "similaires": [7, 12, 21],
+    "acheter": [
+      { "site": "Parfums de Marly", "url": "https://parfums-de-marly.com/fr/products/layton?_pos=1&_sid=b16b43f09&_ss=r", "prix": 225 }
+    ],
+    "commentaires": [
+      { "auteur": "Julien", "note": 5, "texte": "Une ouverture de pomme verte croustillante qui évolue vers une vanille noble." }
+    ]
+  },
+  {
+    "id": 24,
+    "nom": "Erba Pura",
+    "marque": "Xerjoff",
+    "prix": 230,
+    "image": "https://fimgs.net/mdimg/perfume-thumbs/375x500.55157.jpg",
+    "genre": "mixte",
+    "age_cible": "20-55",
+    "saison": ["été", "printemps"],
+    "famille": "fruitée",
+    "notes": { "tete": ["Orange"], "coeur": ["Fruits"], "fond": ["Musc"] },
+    "region": "Italie",
+    "rarete": "niche",
+    "description": "Explosion fruitée ultra puissante.",
+    "note_moyenne": 4.7,
+    "nb_avis": 2100,
+    "similaires": [21, 22, 5],
+    "acheter": [
+      { "site": "Xerjoff", "url": "https://www.xerjoff.com/en-fr/products/erba-pura-eau-de-parfum?variant=41705107751002", "prix": 245 }
+    ],
+    "commentaires": [
+      { "auteur": "Karim", "note": 4, "texte": "Un panier de fruits tropicaux géant. Attention, la puissance est atomique !" }
+    ]
+  },
+  {
+    "id": 25,
+    "nom": "Angels’ Share",
+    "marque": "Kilian",
+    "prix": 220,
+    "image": "https://www.bykilian.fr/media/export/cms/products/kilian/sku_sku_n2e101_400x400_0.jpg",
+    "genre": "mixte",
+    "age_cible": "25-60",
+    "saison": ["automne", "hiver"],
+    "famille": "gourmande",
+    "notes": { "tete": ["Cognac"], "coeur": ["Cannelle"], "fond": ["Vanille"] },
+    "region": "France",
+    "rarete": "niche",
+    "description": "Parfum boisé gourmand alcoolisé très luxueux.",
+    "note_moyenne": 4.8,
+    "nb_avis": 2600,
+    "similaires": [7, 23, 5],
+    "acheter": [
+      { "site": "Kilian", "url": "https://www.bykilian.fr/product/27539/82905/parfum/heritagecollection/angels-share/the-liquors#/sku/208718", "prix": 155 }
+    ],
+    "commentaires": [
+      { "auteur": "Hugo", "note": 5, "texte": "Odeur divine de tarte aux pommes chaude, cannelle et cognac haut de gamme." }
+    ]
+  },
+  {
+    "id": 26,
+    "nom": "Tobacco Vanille",
+    "marque": "Tom Ford",
+    "prix": 340,
+    "image": "https://www.tomfordbeauty.com/media/export/cms/products/tf_sku_t12t-01-0001_400x400_0.jpg",
+    "genre": "mixte",
+    "age_cible": "30-60",
+    "saison": ["automne", "hiver"],
+    "famille": "gourmande",
+    "notes": { "tete": ["Tabac"], "coeur": ["Vanille"], "fond": ["Fève Tonka"] },
+    "region": "USA",
+    "rarete": "niche",
+    "description": "Tabac sucré chaud ultra iconique.",
+    "note_moyenne": 4.9,
+    "nb_avis": 4200,
+    "similaires": [7, 25, 23],
+    "acheter": [
+      { "site": "Tom Ford", "url": "https://www.tomfordbeauty.com/products/tobacco-vanille-eau-de-parfum?_pos=2&_psq=to&_ss=e&_v=1.0", "prix": 300 }
+    ],
+    "commentaires": [
+      { "auteur": "Gabriel", "note": 5, "texte": "Un tabac à pipe opulent enrobé d'une vanille crémeuse. L'élégance même." }
+    ]
+  },
+  {
+    "id": 27,
+    "nom": "Jazz Club",
+    "marque": "Maison Margiela",
+    "prix": 125,
+    "image": "https://fimgs.net/mdimg/perfume/o.20541.jpg",
+    "genre": "homme",
+    "age_cible": "20-45",
+    "saison": ["automne", "hiver"],
+    "famille": "gourmande",
+    "notes": { "tete": ["Rhum"], "coeur": ["Tabac"], "fond": ["Vanille"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Ambiance bar jazz chaleureux.",
+    "note_moyenne": 4.6,
+    "nb_avis": 3100,
+    "similaires": [25, 26, 23],
+    "acheter": [
+      { "site": "Sephora", "url": "https://www.sephora.fr/p/replica-jazz-club-P3387003.html", "prix": 88 }
+    ],
+    "commentaires": [
+      { "auteur": "Maxime", "note": 4, "texte": "On se croirait vraiment dans un vieux club de jazz cubain, l'accord rhum/tabac est top." }
+    ]
+  },
+  {
+    "id": 28,
+    "nom": "Light Blue",
+    "marque": "Dolce & Gabbana",
+    "prix": 95,
+    "image": "https://i1.perfumesclub.com/grande/208671-2.jpg",
+    "genre": "mixte",
+    "age_cible": "18-40",
+    "saison": ["été"],
+    "famille": "fraîche",
+    "notes": { "tete": ["Citron"], "coeur": ["Fleurs blanches"], "fond": ["Musc"] },
+    "region": "Italie",
+    "rarete": "courant",
+    "description": "Fraîcheur estivale méditerranéenne.",
+    "note_moyenne": 4.5,
+    "nb_avis": 9900,
+    "similaires": [11, 3, 4],
+    "acheter": [
+      { "site": "Dolce & Gabbana", "url": "https://www.dolcegabbana.com/en-fr/beauty/perfumes-for-her/light-blue/light-blue-eau-de-parfum---VT034SVT0009V000.html", "prix": 133 }
+    ],
+    "commentaires": [
+      { "auteur": "Sonia", "note": 4, "texte": "Un vrai splash de citron de Sicile rafraîchissant pour les grosses chaleurs." }
+    ]
+  },
+  {
+    "id": 29,
+    "nom": "Alien",
+    "marque": "Mugler",
+    "prix": 105,
+    "image": "https://www.mugler.fr/dw/image/v2/AAQP_PRD/on/demandware.static/-/Sites-mugler-master-catalog/default/dw101fd1bd/images/hi-res/010401002_main.jpg",
+    "genre": "femme",
+    "age_cible": "20-45",
+    "saison": ["hiver", "automne"],
+    "famille": "orientale",
+    "notes": { "tete": ["Jasmin"], "coeur": ["Bois"], "fond": ["Ambre"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Parfum puissant et mystérieux.",
+    "note_moyenne": 4.5,
+    "nb_avis": 7200,
+    "similaires": [2, 10, 5],
+    "acheter": [
+      { "site": "Mugler", "url": "https://www.mugler.fr/parfum/parfum-femme/alien/alien-eau-de-parfum/M010401002.html", "prix": 120 }
+    ],
+    "commentaires": [
+      { "auteur": "Audrey", "note": 5, "texte": "Un jasmin venu d'ailleurs, magnétique et à la tenue intersidérale." }
+    ]
+  },
+  {
+    "id": 30,
+    "nom": "Le Male Elixir",
+    "marque": "Jean Paul Gaultier",
+    "prix": 120,
+    "image": "https://www.jeanpaulgaultier.com/dw/image/v2/AAQP_PRD/on/demandware.static/-/Sites-jpg-master-catalog/default/dwd4fe581f/Y0996347/Y0996347_C099600764_E01_ZHC.jpg",
+    "genre": "homme",
+    "age_cible": "18-45",
+    "saison": ["automne", "hiver"],
+    "famille": "gourmande",
+    "notes": { "tete": ["Lavande"], "coeur": ["Tonka"], "fond": ["Vanille"] },
+    "region": "France",
+    "rarete": "courant",
+    "description": "Version moderne gourmande du classique Le Male.",
+    "note_moyenne": 4.6,
+    "nb_avis": 8400,
+    "similaires": [14, 23, 25],
+    "acheter": [
+      { "site": "Sephora", "url": "https://www.sephora.fr/p/le-male-elixir---eau-de-parfum-P10051068.html", "prix": 112 }
+    ],
+    "commentaires": [
+      { "auteur": "Damien", "note": 5, "texte": "Le miel et la fève tonka apportent une gourmandise folle à la lavande de base. Énorme succès." }
+    ]
+  }
+]

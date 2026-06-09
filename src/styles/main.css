@@ -1,0 +1,577 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap');
+
+:root {
+  --gold: #C8A030;
+  --gold-light: #E8C96A;
+  --gold-dark: #8B6508;
+  --brown: #2a1608;
+  --brown-light: #5a3a1a;
+  --cream: #FDFCF8;
+  --cream-dark: #F0EDE6;
+  --gray: #9a8f80;
+  --gray-dark: #4a4030;
+  --white: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: var(--cream);
+  color: var(--brown);
+  margin: 0;
+  padding: 0;
+}
+
+/* ─── TYPOGRAPHY ─── */
+h1, h2, h3, h4 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  letter-spacing: 2px;
+}
+
+/* ─── NAVBAR ─── */
+.sol-navbar {
+  background: var(--brown) !important;
+  border-bottom: 2px solid var(--gold);
+  padding: 12px 0;
+}
+.sol-navbar .navbar-brand {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.6rem;
+  color: var(--gold-light) !important;
+  letter-spacing: 4px;
+}
+.sol-navbar .nav-link {
+  color: #ccc !important;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0 6px;
+  transition: color 0.2s;
+}
+.sol-navbar .nav-link:hover,
+.sol-navbar .nav-link.active {
+  color: var(--gold-light) !important;
+}
+.sol-navbar .navbar-toggler {
+  border-color: var(--gold);
+}
+.sol-navbar .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(200,160,48,1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* ─── BUTTONS ─── */
+.btn-gold {
+  background: var(--gold);
+  color: var(--brown);
+  border: none;
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 10px 24px;
+  border-radius: 2px;
+  transition: all 0.2s;
+}
+.btn-gold:hover {
+  background: var(--gold-light);
+  color: var(--brown);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(200,160,48,0.3);
+}
+.btn-outline-gold {
+  background: transparent;
+  color: var(--gold);
+  border: 1.5px solid var(--gold);
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 500;
+  padding: 8px 20px;
+  border-radius: 2px;
+  transition: all 0.2s;
+}
+.btn-outline-gold:hover {
+  background: var(--gold);
+  color: var(--brown);
+}
+
+/* ─── GOLD DIVIDER ─── */
+.gold-divider {
+  border: none;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--gold), transparent);
+  margin: 16px 0;
+  opacity: 0.6;
+}
+.gold-diamond::before,
+.gold-diamond::after {
+  content: '';
+  display: inline-block;
+  width: 60px;
+  height: 1px;
+  background: var(--gold);
+  opacity: 0.5;
+  vertical-align: middle;
+  margin: 0 10px;
+}
+
+/* ─── PARFUM CARD ─── */
+.parfum-card {
+  border: 1px solid #e0d8cc;
+  border-radius: 3px;
+  overflow: hidden;
+  background: white;
+  transition: all 0.25s;
+  cursor: pointer;
+  height: 100%;
+}
+.parfum-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(200,160,48,0.2);
+  border-color: var(--gold);
+}
+.parfum-card-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+.parfum-card:hover .parfum-card-img {
+  transform: scale(1.04);
+}
+.parfum-card-img-wrap {
+  overflow: hidden;
+  position: relative;
+  height: 200px;
+}
+.parfum-card-rarete {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--brown);
+  color: var(--gold-light);
+  font-size: 0.6rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 1px;
+}
+.parfum-card-body {
+  padding: 14px 16px;
+}
+.parfum-card-marque {
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+.parfum-card-nom {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.1rem;
+  color: var(--brown);
+  margin-bottom: 4px;
+  letter-spacing: 1px;
+}
+.parfum-card-prix {
+  color: var(--gold-dark);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.parfum-card-stars {
+  color: var(--gold);
+  font-size: 0.75rem;
+}
+.parfum-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 6px;
+}
+.sol-tag {
+  background: var(--cream-dark);
+  color: var(--gray-dark);
+  font-size: 0.6rem;
+  letter-spacing: 1px;
+  padding: 2px 8px;
+  border-radius: 1px;
+  text-transform: uppercase;
+  border: 1px solid #d8d0c0;
+}
+
+/* ─── HERO ─── */
+.sol-hero {
+  background: var(--brown);
+  color: white;
+  padding: 90px 0 70px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.sol-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center top, rgba(200,160,48,0.12) 0%, transparent 70%);
+}
+.sol-hero-sl {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 3.5rem;
+  color: var(--gold-light);
+  letter-spacing: 16px;
+  line-height: 1;
+}
+.sol-hero-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  letter-spacing: 8px;
+  color: rgba(255,255,255,0.85);
+  font-weight: 300;
+  margin-bottom: 6px;
+}
+.sol-hero-sub {
+  font-size: 0.65rem;
+  letter-spacing: 4px;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+/* ─── SEARCH BAR ─── */
+.sol-search-wrap {
+  background: white;
+  border: 1.5px solid var(--gold);
+  border-radius: 2px;
+  display: flex;
+  overflow: hidden;
+  max-width: 600px;
+  margin: 0 auto;
+  box-shadow: 0 4px 20px rgba(200,160,48,0.2);
+}
+.sol-search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 14px 20px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  color: var(--brown);
+  background: white;
+}
+.sol-search-input::placeholder { color: var(--gray); }
+.sol-search-btn {
+  background: var(--gold);
+  border: none;
+  padding: 0 24px;
+  color: var(--brown);
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.sol-search-btn:hover { background: var(--gold-light); }
+
+/* ─── FILTER SIDEBAR ─── */
+.sol-filter-panel {
+  background: white;
+  border: 1px solid #e0d8cc;
+  border-radius: 3px;
+  padding: 20px;
+  position: sticky;
+  top: 80px;
+}
+.sol-filter-title {
+  font-size: 0.65rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold-dark);
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+.sol-filter-section {
+  margin-bottom: 18px;
+}
+.sol-filter-label {
+  font-size: 0.6rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gray);
+  margin-bottom: 8px;
+  display: block;
+}
+.sol-filter-btn {
+  display: inline-block;
+  padding: 4px 10px;
+  margin: 3px 3px 3px 0;
+  font-size: 0.65rem;
+  letter-spacing: 1px;
+  border: 1px solid #d0c8b8;
+  background: var(--cream-dark);
+  color: var(--gray-dark);
+  border-radius: 1px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.sol-filter-btn:hover,
+.sol-filter-btn.active {
+  background: var(--gold);
+  color: var(--brown);
+  border-color: var(--gold);
+}
+.sol-range {
+  width: 100%;
+  accent-color: var(--gold);
+}
+.sol-range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.65rem;
+  color: var(--gray);
+  margin-top: 2px;
+}
+
+/* ─── DETAIL PAGE ─── */
+.sol-detail-img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 3px;
+  box-shadow: 0 8px 32px rgba(42,22,8,0.15);
+}
+.sol-notes-col-title {
+  font-size: 0.6rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.sol-note-tag {
+  display: inline-block;
+  background: var(--cream-dark);
+  border: 1px solid #d0c8b8;
+  color: var(--brown);
+  font-size: 0.65rem;
+  padding: 3px 10px;
+  margin: 2px;
+  border-radius: 1px;
+  letter-spacing: 1px;
+}
+.sol-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.sol-info-item {
+  background: var(--cream-dark);
+  border: 1px solid #e0d8cc;
+  padding: 10px 12px;
+  border-radius: 2px;
+}
+.sol-info-key {
+  font-size: 0.6rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gray);
+  margin-bottom: 2px;
+}
+.sol-info-val {
+  font-size: 0.85rem;
+  color: var(--brown);
+  font-weight: 500;
+}
+
+/* ─── ACHETER SECTION ─── */
+.sol-acheter-card {
+  border: 1px solid #e0d8cc;
+  border-radius: 3px;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  transition: all 0.2s;
+  margin-bottom: 8px;
+  text-decoration: none;
+}
+.sol-acheter-card:hover {
+  border-color: var(--gold);
+  transform: translateX(3px);
+  box-shadow: 0 2px 10px rgba(200,160,48,0.15);
+}
+.sol-acheter-site {
+  font-weight: 600;
+  color: var(--brown);
+  font-size: 0.9rem;
+}
+.sol-acheter-prix {
+  color: var(--gold-dark);
+  font-weight: 700;
+  font-size: 1rem;
+}
+.sol-meilleur-prix {
+  font-size: 0.55rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: white;
+  background: var(--gold);
+  padding: 2px 6px;
+  border-radius: 1px;
+}
+
+/* ─── QUIZ ─── */
+.sol-quiz-wrap {
+  max-width: 700px;
+  margin: 0 auto;
+  background: white;
+  border: 1px solid #e0d8cc;
+  border-radius: 4px;
+  padding: 40px;
+}
+.sol-quiz-progress {
+  height: 4px;
+  background: var(--cream-dark);
+  border-radius: 2px;
+  margin-bottom: 30px;
+  overflow: hidden;
+}
+.sol-quiz-progress-fill {
+  height: 100%;
+  background: var(--gold);
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+.sol-quiz-question {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  text-align: center;
+  margin-bottom: 28px;
+  letter-spacing: 1px;
+  color: var(--brown);
+}
+.sol-quiz-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.sol-quiz-option {
+  border: 1.5px solid #d8d0c0;
+  background: var(--cream-dark);
+  border-radius: 3px;
+  padding: 18px 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+.sol-quiz-option:hover {
+  border-color: var(--gold);
+  background: #FFF9ED;
+}
+.sol-quiz-option.selected {
+  border-color: var(--gold);
+  background: #FFF3D0;
+  box-shadow: 0 0 0 1px var(--gold);
+}
+.sol-quiz-option-icon { font-size: 1.8rem; }
+.sol-quiz-option-label {
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--brown);
+  font-weight: 500;
+}
+
+/* ─── STARS ─── */
+.stars { color: var(--gold); }
+
+/* ─── FOOTER ─── */
+.sol-footer {
+  background: var(--brown);
+  color: #aaa;
+  text-align: center;
+  padding: 28px;
+  font-size: 0.65rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border-top: 2px solid var(--gold);
+}
+.sol-footer span { color: var(--gold); }
+
+/* ─── SECTION TITLES ─── */
+.sol-section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.8rem;
+  letter-spacing: 4px;
+  color: var(--brown);
+  text-align: center;
+}
+.sol-section-sub {
+  font-size: 0.65rem;
+  letter-spacing: 3px;
+  color: var(--gold);
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+/* ─── SIMILAR ─── */
+.sol-similar-section {
+  background: var(--cream-dark);
+  padding: 40px 0;
+  margin-top: 40px;
+}
+
+/* ─── PROFILE BADGE ─── */
+.sol-profile-badge {
+  display: inline-block;
+  background: var(--cream-dark);
+  border: 1px solid var(--gold);
+  color: var(--brown);
+  font-size: 0.65rem;
+  letter-spacing: 1.5px;
+  padding: 4px 12px;
+  margin: 3px;
+  border-radius: 1px;
+  text-transform: uppercase;
+}
+
+/* ─── MATCH SCORE ─── */
+.sol-match-score {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--brown);
+  font-weight: 700;
+  font-size: 0.75rem;
+  padding: 3px 10px;
+  border-radius: 1px;
+  letter-spacing: 1px;
+}
+
+/* ─── BREADCRUMB ─── */
+.sol-breadcrumb {
+  font-size: 0.7rem;
+  color: var(--gray);
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+.sol-breadcrumb a {
+  color: var(--gold-dark);
+  text-decoration: none;
+}
+.sol-breadcrumb a:hover { text-decoration: underline; }
+
+/* ─── PAGE PADDING ─── */
+.sol-page { padding: 40px 0 60px; }
+
+/* ─── RESPONSIVE ─── */
+@media (max-width: 768px) {
+  .sol-hero-sl { font-size: 2.5rem; letter-spacing: 10px; }
+  .sol-hero { padding: 60px 0 50px; }
+  .sol-quiz-options { grid-template-columns: 1fr; }
+  .sol-info-grid { grid-template-columns: 1fr; }
+}
